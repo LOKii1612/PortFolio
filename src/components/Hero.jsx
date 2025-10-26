@@ -19,7 +19,7 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
             className="font-black text-white lg:text-[80px] sm:text-[60px] xs:text-[50px] text-[40px] lg:leading-[98px] mt-2"
           >
-            , I'm <span className="text-[#915EFF]">
+            Hi, I'm <span className="text-[#915EFF]">
               <span className="relative inline-block">
                 <span className="text-cyan-400 text-shadow-glow animate-pulse font-extrabold">N</span>
                 uli
