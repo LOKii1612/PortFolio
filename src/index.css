@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  @apply bg-bgDark text-white m-0 p-0 w-full h-full;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Inter", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+.bg-grid {
+  background-image: radial-gradient(circle at 1px 1px,#1f2937 1px,transparent 0);
+  background-size: 24px 24px;
+}
