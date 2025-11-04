@@ -1,11 +1,14 @@
 import { motion } from 'framer-motion'
 import Hero from './components/Hero'
 import About from './components/About'
-import Skills from './components/Skills'
+import SkillsNew from './components/SkillsNew'
 import Projects from './components/Projects'
-import Contact from './components/Contact'
+import Experience from './components/Experience'
+//import Contact from './components/Contact'
+import ContactInfo from './components/ContactInfo'
 import Footer from './components/Footer'
 import Navbar from './components/Navbar'
+
 import './App.css'
 
 function App() {
@@ -18,14 +21,23 @@ function App() {
       <section id="about" className="min-h-screen">
         <About />
       </section>
-      <section id="skills" className="min-h-screen">
-        <Skills />
+      <section id="skills" className="min-h-screen mb-20 md:mb-32">
+        <SkillsNew />
       </section>
       <section id="projects" className="min-h-screen">
         <Projects />
       </section>
+      <section id="experience" className="min-h-screen mb-20 md:mb-32">
+        <Experience />
+        </section>
+      {/* 
       <section id="contact" className="min-h-screen">
-        <Contact />
+        <Contact /> 
+        </secction>*/}
+
+        <section id="contact" className="min-h-screen">
+          <ContactInfo />
+          
       </section>
       <Footer />
     </div>

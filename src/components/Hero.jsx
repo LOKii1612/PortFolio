@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { Download, Mail } from 'lucide-react'
 import resumeData from '../resumeData'
-import LokeshResume from '../assets/LOKESH RESUME MAIN.pdf'
+import resumePDF from '../assets/LOKESH RESUME Main.pdf'
 
 const Hero = () => {
   return (
@@ -20,12 +20,9 @@ const Hero = () => {
             className="font-black text-white lg:text-[80px] sm:text-[60px] xs:text-[50px] text-[40px] lg:leading-[98px] mt-2"
           >
             Hi, I'm <span className="text-[#915EFF]">
-              <span className="relative inline-block">
-                <span className="text-cyan-400 text-shadow-glow animate-pulse font-extrabold">N</span>
-                uli
-              </span>
-              <span className="mx-4"></span>
-              <span className="text-cyan-400 text-shadow-glow animate-pulse font-extrabold">L</span>okesh
+              {/* <span className="text-cyan-400 text-shadow-glow animate-pulse font-extrabold">N</span>uli 
+              <span className="text-cyan-400 text-shadow-glow animate-pulse font-extrabold">L</span>okesh */}
+              Lokesh Nuli
             </span>
           </motion.h1>
           <motion.p
@@ -52,7 +49,7 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.6 }}
             className="flex flex-wrap gap-4 mt-8"
           >
-            <a href={LokeshResume} download="Lokesh-Resume.pdf">
+            <a href={resumePDF} download="Lokesh_Resume.pdf">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}

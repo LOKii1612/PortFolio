@@ -26,7 +26,7 @@ const Footer = () => {
             viewport={{ once: true }}
             className="text-secondary text-sm mb-4 max-w-md"
           >
-            Full-Stack Developer passionate about creating innovative solutions 
+            AI & Full-Stack Developer passionate about creating innovative solutions 
             with modern technologies and beautiful user experiences.
           </motion.p>
 
@@ -37,7 +37,7 @@ const Footer = () => {
             viewport={{ once: true }}
             className="flex items-center gap-2 text-secondary text-sm"
           >
-            <span>© {new Date().getFullYear()} Nuli Lokesh. Made with</span>
+            <span>© {new Date().getFullYear()} Lokesh Nuli. Made with</span>
             <motion.div
               animate={{ scale: [1, 1.2, 1] }}
               transition={{ duration: 1, repeat: Infinity }}

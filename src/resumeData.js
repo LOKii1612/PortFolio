@@ -34,6 +34,8 @@ const resumeData = {
     languages: ["Java", "Python", "JavaScript"],
     frameworks: ["React.js", "Node.js", "Express", "Flask", "Bootstrap", "Docker"],
     devops: ["GitHub Actions", "CI/CD", "Render Deployments", "Containerization"],
+    aitools: ["LangChain", "LangGraph", "RAG (Retrieval-Augmented Generation)", "LLMs (GPT, Gemini)", "FastAPI", "n8n"],
+    aiplatforms: ["Hugging Face & Sentence Transformers", "Vector Databases (FAISS, Chroma)", "OpenAI & Gemini API"],
     db: ["MySQL", "PostgreSQL", "MongoDB"],
     soft: [
       "Effective Communication",
@@ -63,19 +65,39 @@ const resumeData = {
       ],
       repo: "https://github.com/LOKii1612/Disease_Prediction",
     },
+    // {
+    //   name: "Crypto dApp with Merkle Proofs",
+    //   stack: "React (Vite), Node.js/Express, PostgreSQL, Solidity, Ethers/Web3",
+    //   bullets: [
+    //     "Secure ETH transfer dApp using MetaMask and smart contracts.",
+    //     "Merkle-tree verification of transaction inclusion.",
+    //     "JWT auth, Alchemy infra, env-driven config, health check.",
+    //   ],
+    //   repo: "https://github.com/LOKii1612/Crypto_Transaction",
+    // },
     {
-      name: "Crypto dApp with Merkle Proofs",
-      stack: "React (Vite), Node.js/Express, PostgreSQL, Solidity, Ethers/Web3",
+      name: "HR-BOT AI-Powered HR Assistant",
+      stack: "FastAPI, Gemini, Sentence Transformers, FAISS, React+Vite",
       bullets: [
-        "Secure ETH transfer dApp using MetaMask and smart contracts.",
-        "Merkle-tree verification of transaction inclusion.",
-        "JWT auth, Alchemy infra, env-driven config, health check.",
+        "AI-powered HR assistant with FastAPI backend, Google Gemini integration for responses.",
+        "FAISS vector search for semantic document retrieval, modular architecture with secure config.",
+        "React + Vite frontend with interactive chat interface for automated HR query handling.",
       ],
-      repo: "https://github.com/LOKii1612/Crypto_Transaction",
+      repo: "https://github.com/LOKii1612/HR--Bot",
     },
   ],
 
   experience: [
+    {
+      company: "Cognizant Technology Solutions",
+      role: "Programmer Analyst Trainee",
+      timeline: "June 2025 – Present",
+      location: "Hyderabad, Telangana",
+      bullets: [
+        "Working on automation and GenAI-based full-stack projects using ReactJS, Node.js, and FastAPI, developing intelligent tools and scalable web solutions aligned with enterprise use cases.",
+        "Notice Period: 1 week"
+      ],
+    },
     {
       company: "Enut Technologies",
       role: "Web Intern",
@@ -86,15 +108,7 @@ const resumeData = {
         "Integrated REST APIs and debugged async traffic issues.",
       ],
     },
-    {
-      company: "Grimbyte Technologies",
-      role: "Content Writer",
-      timeline: "Jul 2023 – Sep 2023",
-      location: "Hyderabad, Telangana",
-      bullets: [
-        "Led interns, researched technical topics, increased site traffic ~20%.",
-      ],
-    },
+    
   ],
 
   extras: [
